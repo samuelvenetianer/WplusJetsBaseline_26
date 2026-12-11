@@ -1,3 +1,6 @@
+# THERE ARE SOME FILES THAT ARE UNTRACKED.  
+Currently, there are some local files that haven't been commited (configs, bin, random hpp, inc, dat files). Check if these are needed before closing out development on this repo or passing on to other users.
+
 # WplusJetsBaseline
 Pythia baseline code developed by bjohns
 
